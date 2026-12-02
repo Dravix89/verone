@@ -13,7 +13,7 @@ Site vitrine d'une maison de haute joaillerie fictive : une identité élégante
 
 ![Aperçu du projet](./public/images/apercu.png)
 
-[Voir le site](https://verone.vercel.app/) · [Code source](https://github.com/Dravix89/verone) · [Signaler un problème](https://github.com/Dravix89/verone/issues)
+[Voir le site](https://verone-virid.vercel.app/) · [Code source](https://github.com/Dravix89/verone) · [Signaler un problème](https://github.com/Dravix89/verone/issues)
 
 </div>
 
