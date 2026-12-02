@@ -3,12 +3,7 @@
   grid-template-columns: 1.1fr 1fr;
   gap: 4rem;
   align-items: center;
-  padding-block: clamp(0.5rem, 3.5vw, 4rem) clamp(0.5rem, 1vw, 1rem);
-}
-@media (min-width: 901px) {
-  .hero {
-    min-height: calc(100svh - 65px);
-  }
+  padding-block: clamp(2.5rem, 6vw, 6rem);
 }
 .badge {
   display: inline-flex;
@@ -31,7 +26,7 @@
 }
 .hero h1 {
   font-size: clamp(2.6rem, 6vw, 5rem);
-  margin: 0 0 1.4rem;
+  margin: 1.6rem 0 1.4rem;
 }
 .hero em {
   color: var(--teal);
@@ -157,7 +152,6 @@
   align-items: center;
   gap: 1.4rem;
 }
-
 @media (max-width: 900px) {
   .hero,
   .split {
@@ -165,7 +159,7 @@
   }
   .hero {
     gap: 2rem;
-    padding-block: 0.5rem 2.5rem;
+    padding-block: clamp(2.5rem, 6vw, 5.5rem) 2.5rem;
   }
   .collage {
     max-width: 460px;
@@ -182,7 +176,6 @@
     grid-template-columns: 1fr;
   }
 }
-
 @media (max-width: 480px) {
   .cta {
     grid-template-columns: 1fr;
