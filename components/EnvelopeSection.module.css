@@ -271,5 +271,9 @@
   }
   .stage {
     padding: 5rem 1.6rem 2rem 0;
+    transition: padding-top 0.8s;
+  }
+  .stage:has(.open) {
+    padding-top: 8rem;
   }
 }
