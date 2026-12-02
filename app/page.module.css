@@ -3,7 +3,12 @@
   grid-template-columns: 1.1fr 1fr;
   gap: 4rem;
   align-items: center;
-  padding-block: clamp(0.5rem, 2vw, 2.5rem);
+  padding-block: clamp(0.5rem, 3.5vw, 4rem) clamp(0.5rem, 1vw, 1rem);
+}
+@media (min-width: 901px) {
+  .hero {
+    min-height: calc(100svh - 65px);
+  }
 }
 .badge {
   display: inline-flex;
@@ -152,6 +157,7 @@
   align-items: center;
   gap: 1.4rem;
 }
+
 @media (max-width: 900px) {
   .hero,
   .split {
@@ -176,6 +182,7 @@
     grid-template-columns: 1fr;
   }
 }
+
 @media (max-width: 480px) {
   .cta {
     grid-template-columns: 1fr;

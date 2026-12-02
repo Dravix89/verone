@@ -1,4 +1,24 @@
-.seal{display:inline-flex;align-items:center;justify-content:center;flex:none;border-radius:50%;position:relative;
-  background:var(--seal);box-shadow:var(--seal-shadow);border:2px solid rgba(255,255,255,.16)}
-.seal::after{content:"";position:absolute;inset:4px;border-radius:50%;border:1px solid rgba(241,239,232,.3)}
-.icon{display:block;width:60%;height:60%;margin:auto}
+.seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border-radius: 50%;
+  position: relative;
+  background: var(--seal);
+  box-shadow: var(--seal-shadow);
+  border: 2px solid rgba(255, 255, 255, 0.16);
+}
+.seal::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  border: 1px solid rgba(241, 239, 232, 0.3);
+}
+.icon {
+  display: block;
+  width: 60%;
+  height: 60%;
+  margin: auto;
+}
