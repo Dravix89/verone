@@ -24,13 +24,15 @@ const values = [
 export default function Page() {
   return (
     <>
-      <PageHeader
-        badge="Éthique & transmission"
-        title="Des Valeurs"
-        em="Gravées Dans Le Métal."
-        text="Chaque matière est tracée, chaque pièce est conçue pour être transmise."
-        img={IMG.neck}
-      />
+      <div className={styles.top}>
+        <PageHeader
+          badge="Éthique & transmission"
+          title="Des Valeurs"
+          em="Gravées Dans Le Métal."
+          text="Chaque matière est tracée, chaque pièce est conçue pour être transmise."
+          img={IMG.neck}
+        />
+      </div>
       <section className="band">
         <div className={`wrap ${styles.grid}`}>
           {values.map((v) => (
