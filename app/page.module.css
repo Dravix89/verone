@@ -3,7 +3,7 @@
   grid-template-columns: 1.1fr 1fr;
   gap: 4rem;
   align-items: center;
-  padding-block: clamp(2.5rem, 6vw, 6rem);
+  padding-block: clamp(0.5rem, 2vw, 2.5rem);
 }
 .badge {
   display: inline-flex;
