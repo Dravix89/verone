@@ -1,0 +1,8 @@
+.head{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:center;padding-block:clamp(2.5rem,6vw,5.5rem)}
+.badge{display:inline-flex;align-items:center;gap:.7rem;padding:.55rem 1.2rem;border-radius:999px;background:rgba(52,102,116,.12);border:1px solid rgba(52,102,116,.2);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.head h1{font-size:clamp(2.6rem,6vw,4.8rem);margin:1.5rem 0}
+.head em{color:var(--teal)}
+.text{font-size:1.1rem;color:var(--teal);max-width:56ch}
+.img{aspect-ratio:4/5;border-radius:999px 999px 24px 24px;max-width:460px;width:100%;margin-inline:auto}
+@media(max-width:900px){.head{grid-template-columns:1fr;gap:2.5rem}.img{aspect-ratio:1/1;border-radius:999px 999px 24px 24px;max-width:380px}}
